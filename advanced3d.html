@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced 3D Website</title>
+    <link rel="stylesheet" href="advanced3d.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/light.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body class="no-js">
+    <div id="bg-3d"></div>
+    <nav class="site-nav" role="navigation" aria-label="Main Navigation">
+        <div class="nav-inner">
+            <div class="brand">Portfolio</div>
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="content">
+        <header class="hero" id="hero">
+            <h1><span class="gradient-text">Crafting Immersive Web & 3D Experiences</span></h1>
+            <p>Creative Developer blending code, design & storytelling.</p>
+            <a href="#projects" class="primary-btn">View Work</a>
+        </header>
+        <section class="about" id="about" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+            <h2>About Me</h2>
+            <p>
+            I am a passionate web developer specializing in interactive 3D experiences, creative coding, and modern web design. I love blending technology and art to create immersive digital stories.
+            </p>
+        </section>
+        <section class="services" id="services">
+            <h2>Services</h2>
+            <div class="cards-grid">
+                <div class="svc-card">
+                    <i class="fa-solid fa-cube"></i>
+                    <h3>3D Web Apps</h3>
+                    <p>Custom Three.js & WebGL experiences optimized for performance & impact.</p>
+                </div>
+                <div class="svc-card">
+                    <i class="fa-solid fa-desktop"></i>
+                    <h3>Creative Frontend</h3>
+                    <p>Responsive, accessible, component-driven interfaces with premium polish.</p>
+                </div>
+                <div class="svc-card">
+                    <i class="fa-solid fa-compass"></i>
+                    <h3>Interactive Storytelling</h3>
+                    <p>Scroll-based narrative journeys using GSAP, ScrollTrigger & shaders.</p>
+                </div>
+                <div class="svc-card">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <h3>Performance Tuning</h3>
+                    <p>Auditing & optimizing bundle size, FPS, loading & runtime responsiveness.</p>
+                </div>
+            </div>
+        </section>
+        <section class="projects" id="projects">
+            <h2>Projects</h2>
+            <div class="project-list">
+                <div class="project-card">
+                    <img src="img/{0FE9959F-A917-4315-BABB-D4124DEDED3D}.png" alt="3D Portfolio Screenshot" class="project-img">
+                    <h3>3D Portfolio</h3>
+                    <p>A personal portfolio with animated 3D backgrounds and smooth scroll effects.</p>
+                </div>
+                <div class="project-card">
+                    <img src="img/{A57C08D4-01E4-4E7B-B8C4-1513A51D8CB6}.png" alt="Interactive Product Demo Screenshot" class="project-img">
+                    <h3>Interactive Product Demo</h3>
+                    <p>WebGL-powered product showcase with real-time interaction and animation.</p>
+                </div>
+                <div class="project-card">
+                    <img src="img/{BCA92150-01F8-422F-B7FB-D5CEEBA97458}.png" alt="Creative Landing Page Screenshot" class="project-img">
+                    <h3>Creative Landing Page</h3>
+                    <p>Landing page with GSAP scroll animations and SVG morphing backgrounds.</p>
+                </div>
+            </div>
+        </section>
+        <section class="skills" id="skills">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Three.js</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">GSAP</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">WebGL</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">React</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">TypeScript</span>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percentage">92%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="92"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">CSS/SCSS</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Performance Optimization</span>
+                        <span class="skill-percentage">82%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="82"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="experience" id="experience">
+            <h2>Experience</h2>
+            <div class="timeline">
+                <div class="entry">
+                    <span class="year">2024–2025</span>
+                    <h3>Senior Creative Developer</h3>
+                    <p>Led development of immersive marketing microsites & interactive 3D brand assets.</p>
+                </div>
+                <div class="entry">
+                    <span class="year">2022–2024</span>
+                    <h3>Frontend Engineer</h3>
+                    <p>Built scalable component libraries & performance optimized customer journeys.</p>
+                </div>
+                <div class="entry">
+                    <span class="year">2020–2022</span>
+                    <h3>Creative Technologist</h3>
+                    <p>Prototyped experimental UI concepts merging motion, 3D & user research.</p>
+                </div>
+            </div>
+        </section>
+        <section class="testimonials" id="testimonials">
+            <h2><i class="fa-solid fa-comment-dots"></i> Testimonials</h2>
+            <div class="testi-carousel">
+                <button class="testi-arrow testi-arrow-left" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="testi-carousel-track">
+                    <div class="testi-card">
+                        <div class="testi-profile">
+                            <img src="img/pexels-olly-846741.jpg" alt="Alex Kim" class="testi-avatar">
+                            <div>
+                                <div class="testi-name">Alex Kim</div>
+                                <div class="testi-role">Product Lead, TechNova</div>
+                            </div>
+                        </div>
+                        <div class="testi-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <blockquote>“A rare mix of engineering depth & design sensibility.”</blockquote>
+                    </div>
+                    <div class="testi-card">
+                        <div class="testi-profile">
+                            <img src="images/profile2.jpg" alt="Priya Singh" class="testi-avatar">
+                            <div>
+                                <div class="testi-name">Priya Singh</div>
+                                <div class="testi-role">Marketing Director, Brandly</div>
+                            </div>
+                        </div>
+                        <div class="testi-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <blockquote>“Elevated our brand presence with stunning real‑time 3D.”</blockquote>
+                    </div>
+                    <div class="testi-card">
+                        <div class="testi-profile">
+                            <img src="images/profile3.jpg" alt="Samir Patel" class="testi-avatar">
+                            <div>
+                                <div class="testi-name">Samir Patel</div>
+                                <div class="testi-role">CTO, NextGen Apps</div>
+                            </div>
+                        </div>
+                        <div class="testi-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <blockquote>“Fast, reliable & always pushing the creative envelope.”</blockquote>
+                    </div>
+                </div>
+                <button class="testi-arrow testi-arrow-right" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+            <div class="testi-indicators">
+                <button class="testi-dot" aria-label="Show testimonial 1"></button>
+                <button class="testi-dot" aria-label="Show testimonial 2"></button>
+                <button class="testi-dot" aria-label="Show testimonial 3"></button>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <h2>Contact</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+        <footer class="footer">
+            <nav>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <span>&copy; 2025 Jane Doe</span>
+        </footer>
+    </div>
+    <script src="advanced3d.js"></script>
+</body>
+</html>
